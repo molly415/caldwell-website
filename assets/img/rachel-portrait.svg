@@ -1,0 +1,59 @@
+<svg viewBox="0 0 600 730" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engraving-style portrait of Rachel Craighead Caldwell">
+  <defs>
+    <radialGradient id="rpVig" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#f7eed6"/>
+      <stop offset="70%" stop-color="#e9dab8"/>
+      <stop offset="100%" stop-color="#d8c39a"/>
+    </radialGradient>
+    <linearGradient id="rpGown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#33403a"/>
+      <stop offset="100%" stop-color="#1d352a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="730" fill="#f4e8ce"/>
+  <rect x="16" y="16" width="568" height="698" fill="none" stroke="#2d5a3d" stroke-width="3"/>
+  <rect x="26" y="26" width="548" height="678" fill="none" stroke="#b08d57" stroke-width="1.5"/>
+
+  <ellipse cx="300" cy="300" rx="232" ry="262" fill="url(#rpVig)" stroke="#9c7f4f" stroke-width="2"/>
+  <clipPath id="rpClip"><ellipse cx="300" cy="300" rx="230" ry="260"/></clipPath>
+
+  <g clip-path="url(#rpClip)">
+    <g stroke="#cdb88c" stroke-width="1" opacity="0.5">
+      <line x1="80" y1="120" x2="520" y2="120"/>
+      <line x1="80" y1="150" x2="520" y2="150"/>
+      <line x1="80" y1="180" x2="520" y2="180"/>
+    </g>
+
+    <!-- gown / shoulders -->
+    <path d="M300 560 C 150 560 96 466 104 366 C 160 392 220 408 300 408 C 380 408 440 392 496 366 C 504 466 450 560 300 560 Z" fill="url(#rpGown)"/>
+    <!-- fichu / shawl -->
+    <path d="M300 408 C 252 408 214 396 186 380 C 220 446 260 470 300 470 C 340 470 380 446 414 380 C 386 396 348 408 300 408 Z" fill="#efe8d8" opacity="0.92"/>
+    <!-- neck -->
+    <path d="M272 362 C 272 392 328 392 328 362 L 328 336 L 272 336 Z" fill="#e7c19a"/>
+
+    <!-- head -->
+    <ellipse cx="300" cy="250" rx="86" ry="100" fill="#ecca9f"/>
+    <!-- hair pulled back, with cap -->
+    <path d="M214 250 C 206 158 254 124 300 124 C 346 124 394 158 386 250 C 384 200 350 176 300 176 C 250 176 216 200 214 250 Z" fill="#7a6a52"/>
+    <!-- linen cap -->
+    <path d="M300 120 C 224 120 200 168 206 214 C 230 196 262 188 300 188 C 338 188 370 196 394 214 C 400 168 376 120 300 120 Z" fill="#f4efe2" stroke="#d8cdb2" stroke-width="1.5"/>
+    <path d="M206 214 C 200 250 214 280 236 296 C 224 264 222 236 226 216 Z" fill="#efe8d8"/>
+    <path d="M394 214 C 400 250 386 280 364 296 C 376 264 378 236 374 216 Z" fill="#efe8d8"/>
+
+    <!-- features -->
+    <path d="M258 232 C 270 224 286 224 296 232" fill="none" stroke="#7a5e3c" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M304 232 C 314 224 330 224 342 232" fill="none" stroke="#7a5e3c" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="278" cy="244" rx="4.6" ry="5.6" fill="#4a3826"/>
+    <ellipse cx="322" cy="244" rx="4.6" ry="5.6" fill="#4a3826"/>
+    <path d="M300 248 L 297 284 L 310 286" fill="none" stroke="#b58f63" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M282 306 C 294 314 306 314 318 306" fill="none" stroke="#a85b4e" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="116" y="612" width="368" height="78" rx="6" fill="#14281d"/>
+    <rect x="122" y="618" width="356" height="66" rx="4" fill="none" stroke="#b08d57" stroke-width="1.4"/>
+    <text x="300" y="652" text-anchor="middle" font-family="Georgia, serif" font-size="27" fill="#f4e8ce" letter-spacing="1.5">RACHEL CALDWELL</text>
+    <text x="300" y="676" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#cbb78c" font-style="italic">née Craighead · d. 1825</text>
+  </g>
+</svg>

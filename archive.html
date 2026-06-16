@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The David Caldwell Project document archive: originals, the Walker, Timmons, and McCuiston collections, maps, and transcripts — a structure for organizing primary and secondary materials." />
+  <title>Documents &amp; Archive — David Caldwell Project</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    .filterbar { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 28px; }
+    .filterbar button {
+      border:1px solid var(--stone-300); background:#fff; color:var(--stone-700);
+      padding:8px 14px; border-radius:999px; font-size:.86rem; cursor:pointer; font-family:var(--sans);
+    }
+    .filterbar button.active { background:var(--stone-950); color:#fff; border-color:var(--stone-950); }
+    .coll-card { display:flex; flex-direction:column; }
+    .coll-card .count { font-size:.78rem; color:var(--stone-500); margin-top:auto; padding-top:14px; }
+    .empty-hint { color:var(--stone-500); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">David Caldwell Project<small>1725 – 1824</small></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="biography.html">Biography</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="academy.html">Academy</a>
+        <a href="ministry.html">Ministry</a>
+        <a href="revolution.html">Revolution</a>
+        <a href="people.html">People</a>
+        <a href="archive.html">Archive</a>
+        <a href="maps.html">Maps</a>
+        <a href="communicator.html">Ask David</a>
+        <a href="sources.html">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-head">
+    <div class="inner">
+      <span class="eyebrow">Documents &amp; Archive</span>
+      <h1>The project collections</h1>
+      <p class="lead">A structure for organizing the project's primary documents, family collections, maps, and transcripts. Collections are placeholders ready to be filled as materials are cataloged.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="filterbar" id="filterbar">
+      <button class="active" data-filter="all">All collections</button>
+      <button data-filter="primary">Primary sources</button>
+      <button data-filter="family">Family collections</button>
+      <button data-filter="geo">Maps &amp; places</button>
+      <button data-filter="text">Transcripts</button>
+    </div>
+
+    <div class="grid cols-3" id="collections">
+      <div class="card coll-card" data-cat="primary">
+        <h3 style="margin-top:0">Originals</h3>
+        <p>Primary documents, scans, source images, and direct transcriptions tied to David Caldwell himself.</p>
+        <div class="count">Awaiting cataloged items</div>
+      </div>
+      <div class="card coll-card" data-cat="family">
+        <h3 style="margin-top:0">Walker Documents</h3>
+        <p>Walker-related references, correspondence, notes, and contextual material.</p>
+        <div class="count">Awaiting cataloged items</div>
+      </div>
+      <div class="card coll-card" data-cat="family">
+        <h3 style="margin-top:0">Timmons Documents</h3>
+        <p>Timmons-related research and extracted references connected to the Caldwell circle.</p>
+        <div class="count">Awaiting cataloged items</div>
+      </div>
+      <div class="card coll-card" data-cat="family">
+        <h3 style="margin-top:0">McCuiston Documents</h3>
+        <p>McCuiston material and supporting documents.</p>
+        <div class="count">Awaiting cataloged items</div>
+      </div>
+      <div class="card coll-card" data-cat="geo">
+        <h3 style="margin-top:0">Maps</h3>
+        <p>Geographic context for Guilford County, Alamance, Buffalo, routes, churches, and related sites.</p>
+        <div class="count"><a href="maps.html">See Maps &amp; Places →</a></div>
+      </div>
+      <div class="card coll-card" data-cat="text">
+        <h3 style="margin-top:0">Transcripts</h3>
+        <p>Readable text versions of sermons, letters, records, and source extracts.</p>
+        <div class="count">Awaiting cataloged items</div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:36px">
+      <strong>How to grow the archive.</strong> Each collection above is a container. As documents are
+      scanned and transcribed, add an entry with a title, date, a short description, a link to the scan, and
+      a pointer back to the <a href="sources.html">master authority file</a>. A searchable, item-level index
+      can be layered on top once enough records exist.
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>The David Caldwell Project · A public-history research website</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="maps.html">Maps</a>
+        <a href="sources.html">Sources &amp; citations</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/nav.js"></script>
+  <script>
+    (function(){
+      var bar = document.getElementById('filterbar');
+      var cards = document.querySelectorAll('#collections .coll-card');
+      bar.addEventListener('click', function(e){
+        var btn = e.target.closest('button'); if(!btn) return;
+        bar.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+        btn.classList.add('active');
+        var f = btn.getAttribute('data-filter');
+        cards.forEach(function(c){
+          c.style.display = (f==='all' || c.getAttribute('data-cat')===f) ? '' : 'none';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ask historically grounded questions about David Caldwell, with answers adapted for students, teachers, researchers, and visitors." />
+  <title>Ask David Caldwell | David Caldwell Project</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">David Caldwell Project<small>1725 - 1824</small></a>
+      <button class="nav-toggle" aria-label="Toggle menu">Menu</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="biography.html">Biography</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="academy.html">Academy</a>
+        <a href="ministry.html">Ministry</a>
+        <a href="revolution.html">Revolution</a>
+        <a href="people.html">People</a>
+        <a href="archive.html">Archive</a>
+        <a href="maps.html">Maps</a>
+        <a href="communicator.html">Ask David</a>
+        <a href="sources.html">Sources</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="crumb"><a href="index.html">Home</a> / Ask David</div>
+
+  <section class="page-head">
+    <div class="inner">
+      <span class="eyebrow">AI communicator prototype</span>
+      <h1>Ask David Caldwell</h1>
+      <p class="lead">
+        Ask questions about David Caldwell's ministry, academy, Revolutionary-era world, and legacy.
+        Answers are written as a historically grounded interpretation, not as a claim that Caldwell's
+        own words survive for every topic.
+      </p>
+    </div>
+  </section>
+
+  <main class="section communicator-layout">
+    <section class="communicator-panel" aria-labelledby="ask-heading">
+      <div class="persona-strip" aria-label="Choose who is asking">
+        <button class="persona-chip active" type="button" data-persona="visitor">Visitor</button>
+        <button class="persona-chip" type="button" data-persona="student">Student</button>
+        <button class="persona-chip" type="button" data-persona="teacher">Teacher</button>
+        <button class="persona-chip" type="button" data-persona="researcher">Researcher</button>
+        <button class="persona-chip" type="button" data-persona="descendant">Family / Local</button>
+      </div>
+
+      <form class="ask-form" id="ask-form">
+        <label for="question" id="ask-heading">What would you like to ask?</label>
+        <div class="ask-row">
+          <textarea id="question" name="question" rows="3" placeholder="Try: What was Caldwell's Log College?"></textarea>
+          <button class="btn btn-dark" type="submit">Ask</button>
+        </div>
+      </form>
+
+      <div class="suggestions" aria-label="Suggested questions">
+        <button type="button" data-question="Who was David Caldwell?">Who was he?</button>
+        <button type="button" data-question="What was Caldwell's Log College?">Log College</button>
+        <button type="button" data-question="How was he connected to the American Revolution?">Revolution</button>
+        <button type="button" data-question="Tell me about Rachel Caldwell.">Rachel</button>
+        <button type="button" data-question="What sources support this?">Sources</button>
+      </div>
+
+      <article class="answer-card" id="answer" aria-live="polite">
+        <div class="answer-kicker">Ready</div>
+        <h2>Choose who is asking, then ask a question.</h2>
+        <p>
+          This first version uses the site's authority file and topic pages as guardrails. It will answer
+          common questions directly, adapt the tone for the audience, and say when the current evidence is
+          too thin for a confident answer.
+        </p>
+      </article>
+    </section>
+
+    <aside class="communicator-notes" aria-label="Communicator notes">
+      <div class="callout">
+        <strong>Accuracy rule:</strong> this communicator should be source-bound. When it does not have
+        evidence, it should say so and point visitors back to the archive or sources.
+      </div>
+      <div class="card compact-card">
+        <h3>How it adapts</h3>
+        <p>
+          Students get plain-language answers. Teachers get classroom framing. Researchers get cautious
+          source notes. Family and local visitors get more place-based context.
+        </p>
+      </div>
+      <div class="card compact-card">
+        <h3>Next step</h3>
+        <p>
+          A production AI version can use the same rules, but connect to a private knowledge base built
+          from transcripts, citations, and page content.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>The David Caldwell Project · A public-history research website</p>
+      <div class="footer-links">
+        <a href="biography.html">Biography</a>
+        <a href="archive.html">Archive</a>
+        <a href="sources.html">Sources &amp; citations</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/nav.js"></script>
+  <script src="assets/ai-david.js"></script>
+</body>
+</html>

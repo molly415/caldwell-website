@@ -1,0 +1,66 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a colonial Presbyterian meeting house representing Buffalo and Alamance churches">
+  <defs>
+    <linearGradient id="bcSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef5f0"/>
+      <stop offset="100%" stop-color="#f4e8ce"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="540" fill="url(#bcSky)"/>
+  <rect x="14" y="14" width="772" height="512" fill="none" stroke="#2d5a3d" stroke-width="3"/>
+  <rect x="22" y="22" width="756" height="496" fill="none" stroke="#b08d57" stroke-width="1.2"/>
+
+  <!-- distant treeline -->
+  <g fill="#cdd9c9">
+    <ellipse cx="120" cy="378" rx="80" ry="46"/>
+    <ellipse cx="700" cy="372" rx="96" ry="52"/>
+    <ellipse cx="600" cy="384" rx="70" ry="40"/>
+  </g>
+  <!-- ground -->
+  <rect x="22" y="392" width="756" height="126" fill="#d8c79b"/>
+  <path d="M22 392 Q 400 372 778 392 L 778 420 Q 400 402 22 420 Z" fill="#cbb98a"/>
+
+  <!-- church body -->
+  <g stroke="#3a2f22" stroke-width="2.5">
+    <rect x="250" y="248" width="300" height="156" fill="#efe6d2"/>
+    <!-- roof -->
+    <polygon points="234,250 400,168 566,250" fill="#5b4a33"/>
+    <polygon points="234,250 400,168 566,250" fill="none"/>
+    <!-- steeple base -->
+    <rect x="372" y="120" width="56" height="64" fill="#e6dcc4"/>
+    <!-- belfry -->
+    <rect x="378" y="86" width="44" height="40" fill="#ddd2b8"/>
+    <!-- spire -->
+    <polygon points="372,86 400,28 428,86" fill="#2d5a3d"/>
+    <!-- finial -->
+    <line x1="400" y1="28" x2="400" y2="12"/>
+    <circle cx="400" cy="10" r="4" fill="#b08d57" stroke="none"/>
+  </g>
+
+  <!-- belfry opening -->
+  <rect x="392" y="96" width="16" height="22" rx="8" fill="#6b5b3e"/>
+  <!-- door -->
+  <rect x="372" y="332" width="56" height="72" rx="2" fill="#5b4a33" stroke="#3a2f22" stroke-width="2"/>
+  <line x1="400" y1="334" x2="400" y2="402" stroke="#2a2117" stroke-width="1.5"/>
+  <!-- windows (round-arched, Presbyterian plain style) -->
+  <g fill="#cfdbe6" stroke="#3a2f22" stroke-width="2">
+    <path d="M286 300 h34 v52 h-34 z M286 300 a17 17 0 0 1 34 0"/>
+    <path d="M482 300 h34 v52 h-34 z M482 300 a17 17 0 0 1 34 0"/>
+    <path d="M286 264 h34 v22 h-34 z"/>
+    <path d="M482 264 h34 v22 h-34 z"/>
+  </g>
+  <line x1="303" y1="288" x2="303" y2="352" stroke="#3a2f22" stroke-width="1.2"/>
+  <line x1="499" y1="288" x2="499" y2="352" stroke="#3a2f22" stroke-width="1.2"/>
+
+  <!-- foreground gravestones (Buffalo churchyard) -->
+  <g fill="#cfc4a4" stroke="#9c8b62" stroke-width="1.5">
+    <path d="M150 470 h28 v-30 a14 14 0 0 0 -28 0 z"/>
+    <path d="M196 478 h24 v-24 a12 12 0 0 0 -24 0 z"/>
+    <path d="M620 474 h26 v-28 a13 13 0 0 0 -26 0 z"/>
+  </g>
+
+  <!-- title plate -->
+  <rect x="240" y="436" width="320" height="58" rx="6" fill="#14281d"/>
+  <text x="400" y="466" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#f4e8ce" letter-spacing="1">Buffalo Presbyterian Church</text>
+  <text x="400" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#cbb78c" font-style="italic">Guilford County · Caldwell's pulpit &amp; burial place</text>
+</svg>

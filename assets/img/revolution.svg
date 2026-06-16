@@ -1,0 +1,59 @@
+<svg viewBox="0 0 800 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Revolutionary-era emblem: crossed muskets, a tricorne hat, and the Guilford battlefield">
+  <defs>
+    <linearGradient id="rvSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7efe9"/>
+      <stop offset="100%" stop-color="#f4e8ce"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="540" fill="url(#rvSky)"/>
+  <rect x="14" y="14" width="772" height="512" fill="none" stroke="#2d5a3d" stroke-width="3"/>
+  <rect x="22" y="22" width="756" height="496" fill="none" stroke="#b08d57" stroke-width="1.2"/>
+
+  <!-- battlefield hills -->
+  <path d="M22 392 Q 220 330 420 372 T 778 360 L 778 518 L 22 518 Z" fill="#cdbb8c"/>
+  <path d="M22 432 Q 280 392 540 420 T 778 410 L 778 518 L 22 518 Z" fill="#bda975"/>
+
+  <!-- faint marching column silhouettes -->
+  <g fill="#9c8b62" opacity="0.7">
+    <g transform="translate(120,372)"><rect x="-3" y="-22" width="6" height="22"/><circle cx="0" cy="-27" r="5"/></g>
+    <g transform="translate(150,376)"><rect x="-3" y="-22" width="6" height="22"/><circle cx="0" cy="-27" r="5"/></g>
+    <g transform="translate(180,380)"><rect x="-3" y="-22" width="6" height="22"/><circle cx="0" cy="-27" r="5"/></g>
+    <g transform="translate(640,372)"><rect x="-3" y="-22" width="6" height="22"/><circle cx="0" cy="-27" r="5"/></g>
+    <g transform="translate(668,376)"><rect x="-3" y="-22" width="6" height="22"/><circle cx="0" cy="-27" r="5"/></g>
+  </g>
+
+  <!-- central emblem: crossed muskets -->
+  <g stroke="#3a2c18" stroke-width="6" stroke-linecap="round">
+    <line x1="300" y1="150" x2="500" y2="350"/>
+    <line x1="500" y1="150" x2="300" y2="350"/>
+  </g>
+  <!-- musket barrels (lighter steel) -->
+  <g stroke="#6b5b46" stroke-width="2.4" stroke-linecap="round">
+    <line x1="300" y1="150" x2="500" y2="350"/>
+    <line x1="500" y1="150" x2="300" y2="350"/>
+  </g>
+  <!-- bayonets -->
+  <line x1="500" y1="150" x2="522" y2="128" stroke="#8c8270" stroke-width="3"/>
+  <line x1="300" y1="150" x2="278" y2="128" stroke="#8c8270" stroke-width="3"/>
+
+  <!-- tricorne hat at center -->
+  <g transform="translate(400,250)">
+    <ellipse cx="0" cy="6" rx="62" ry="26" fill="#28332b"/>
+    <path d="M-62 6 Q 0 -54 62 6 Q 0 -18 -62 6 Z" fill="#1d352a"/>
+    <path d="M-58 8 Q 0 30 58 8" fill="none" stroke="#b08d57" stroke-width="2.5"/>
+    <circle cx="42" cy="-6" r="5" fill="#b08d57"/>
+  </g>
+
+  <!-- banner ribbon -->
+  <g>
+    <path d="M210 312 L 350 300 L 350 336 L 210 348 Z" fill="#2d5a3d"/>
+    <path d="M590 312 L 450 300 L 450 336 L 590 348 Z" fill="#2d5a3d"/>
+    <path d="M340 296 L 460 296 L 460 344 L 340 344 Z" fill="#347049"/>
+    <text x="400" y="327" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#f4e8ce" letter-spacing="2">LIBERTY</text>
+  </g>
+
+  <rect x="232" y="436" width="336" height="58" rx="6" fill="#14281d"/>
+  <text x="400" y="466" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#f4e8ce" letter-spacing="1">Revolution &amp; Public Life</text>
+  <text x="400" y="485" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#cbb78c" font-style="italic">A £200 bounty · Cornwallis on the plantation, 1781</text>
+</svg>
